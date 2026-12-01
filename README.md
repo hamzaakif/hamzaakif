@@ -4,7 +4,7 @@ Full-stack software engineer with 5 years of experience building B2B SaaS produc
 
 - 🔧 **Stack:** React, Redux Toolkit, Node.js, Express, MongoDB, PostgreSQL, Kafka
 - 🤖 **AI:** OpenAI API, Langfuse prompt versioning, embeddings, automated output validation
-- 🏗️ **Recent work:** built an AI workflow that generates complete assessments and validates its own output, cutting question creation from ~15–20 minutes to ~2–3
+- 🏗️ **Recent work:** LLM-powered features with automated output validation, plus a proctored-assessment desktop app in Electron
 - 🔒 Most of my production work lives in private company repositories (see the contribution graph)
 
 📫 hamzaakif.work@gmail.com · [LinkedIn](https://linkedin.com/in/hamzaakif)
